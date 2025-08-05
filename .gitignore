@@ -1,0 +1,9 @@
+.crush/
+*.db
+*.db-*
+*.log
+.DS_Store
+node_modules/
+target/
+.cargo/
+.nix-chroot
