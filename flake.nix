@@ -24,7 +24,7 @@
         devShells.default = pkgs.mkShell {
           packages = [pkgs.nur.repos.charmbracelet.crush];
           shellHook = ''
-            export $(sops -d $HOME/nixconfig/modules/secrets/fullsecrets.yaml | yq -o=shell | grep GROQ)
+            export $(sops -d $HOME/nixconfig/modules/secrets/apikeys.yaml | yq -o=shell | grep GROQ)
           '';
         };
       }
